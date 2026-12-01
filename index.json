@@ -14,6 +14,18 @@
       "requires": ["Hermes Agent", "git"],
       "platforms": ["windows", "linux"],
       "notes_ru": "Читает state.db профиля Hermes и opencode.db. Путь к базе OpenCode меняется переменной OPENCODE_DB. Баланс OpenRouter показывается только при наличии ключа OpenRouter."
+    },
+    {
+      "name": "key-switcher",
+      "folder": "key-switcher",
+      "install": "Arachundr/hermes-plugins#key-switcher",
+      "version": "1.1.0",
+      "summary_ru": "Переключатель ключей OpenRouter в статусбаре: счётчик бесплатных запросов на каждый ключ, добавление и удаление ключей прямо из окна плагина. Ключи хранятся только локально.",
+      "summary_en": "OpenRouter key switcher in the status bar: per-key free-request counter, add and remove keys from the plugin window. Keys stay local.",
+      "provides": ["dashboard", "desktop statusbar"],
+      "requires": ["Hermes Agent"],
+      "platforms": ["windows", "linux"],
+      "notes_ru": "Ключи лежат в auth.json профиля (пул credential_pool.openrouter) и в репозиторий не попадают. После установки backend-часть требует перезапуска Hermes."
     }
   ]
 }

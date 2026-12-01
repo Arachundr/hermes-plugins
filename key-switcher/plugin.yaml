@@ -1,0 +1,11 @@
+name: key-switcher
+label: Key Switcher
+kind: standalone
+version: 1.1.0
+author: local
+description: >
+  Switch the active OpenRouter API key from a dropdown in the status bar, with a
+  per-key free-request counter, and add or remove keys from the plugin window.
+requires_hermes: ">=0.22.0"
+provides_tools: []
+provides_hooks: []

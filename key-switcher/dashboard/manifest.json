@@ -1,0 +1,8 @@
+{
+  "name": "key-switcher",
+  "label": "Key Switcher",
+  "description": "Switch the active OpenRouter API key from a dropdown in the status bar.",
+  "icon": "Key",
+  "version": "1.0.0",
+  "api": "plugin_api.py"
+}
