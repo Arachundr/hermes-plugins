@@ -1,0 +1,19 @@
+{
+  "repository": "Arachundr/hermes-plugins",
+  "updated": "2026-12-01",
+  "install_hint": "hermes plugins install OWNER/REPO#folder --enable",
+  "plugins": [
+    {
+      "name": "cost-meter",
+      "folder": "cost-meter",
+      "install": "Arachundr/hermes-plugins#cost-meter",
+      "version": "2.0.0",
+      "summary_ru": "Панель расходов: сколько стоила текущая сессия, её субагенты и недавние сессии OpenCode. Суммы берутся из биллинга OpenRouter.",
+      "summary_en": "Spend panel: cost of the current session, its subagents and recent OpenCode sessions, priced from OpenRouter billing.",
+      "provides": ["dashboard", "desktop widget"],
+      "requires": ["Hermes Agent", "git"],
+      "platforms": ["windows", "linux"],
+      "notes_ru": "Читает state.db профиля Hermes и opencode.db. Путь к базе OpenCode меняется переменной OPENCODE_DB. Баланс OpenRouter показывается только при наличии ключа OpenRouter."
+    }
+  ]
+}

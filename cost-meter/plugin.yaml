@@ -1,0 +1,13 @@
+name: cost-meter
+label: Cost Meter
+kind: standalone
+version: 2.0.0
+author: local
+description: >
+  Live spend for the focused Hermes session and its subagents, plus recent
+  OpenCode CLI sessions, with exact OpenRouter billed cost when available.
+  Breaks usage down by model and shows the account balance on demand. Ships a
+  desktop pane above the profile rail and a statusbar chip. No LLM calls.
+requires_hermes: ">=0.22.0"
+provides_tools: []
+provides_hooks: []
